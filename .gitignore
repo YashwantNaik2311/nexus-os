@@ -1,0 +1,25 @@
+# Build output
+/build/
+
+# Generated bootable images
+*.iso
+*.hdd
+
+# Pinned third-party Limine binaries (large; fetched by scripts/fetch-limine.ps1)
+# The small pinned protocol header (third_party/limine/limine.h) and
+# third_party/limine/VERSION.txt are kept in source control.
+/third_party/limine/limine-binary/
+/third_party/limine/*.zip
+
+# Build logs
+cmake_log.txt
+cmake_output.txt
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
